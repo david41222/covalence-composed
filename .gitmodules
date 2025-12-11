@@ -1,0 +1,9 @@
+[submodule "db"]
+	path = db
+	url = https://github.com/david41222/covalence-db
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/david41222/frontend-v2.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/david41222/covalenceBackEndV1.git

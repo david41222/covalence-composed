@@ -1,0 +1,23 @@
+version: '3'
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - 3000:3000
+
+  backend:
+    build: ./backend
+    ports:
+      - 5050:5050
+
+  db:
+    build: ./db
+    ports:
+      - 27017:27017
+    environment:
+      MONGO_INITDB_DATABASE: covalence
+      MONGO_INITDB_ROOT_USERNAME: covalence
+      MONGO_INITDB_ROOT_PASSWORD: s3cr3t
+    volumes:
+      - ./db/provision_user.js:/docker-entrypoint-initdb.d/provision_user.js:Z
